@@ -36,3 +36,185 @@
     transform: rotate(360deg);
   }
 }
+
+/* ESTILO GENERAL STAR WARS */
+body {
+  background: radial-gradient(circle at center, #0b0d17 0%, #000000 100%);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+
+/* TÍTULO CON EFECTO LUMINOSO */
+
+h1.text-primary {
+  color: #ffe81f !important;
+  text-shadow: 0 0 15px #ffe81f, 0 0 30px #ffcc00;
+  letter-spacing: 2px;
+  font-weight: 700;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #ffe81f;
+  }
+  to {
+    text-shadow: 0 0 25px #ffcc00, 0 0 40px #ffe81f;
+  }
+}
+
+
+/* TARJETAS DE PERSONAJES */
+
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  padding: 0 20px;
+}
+
+.character-card {
+  background: linear-gradient(145deg, #181a27, #0b0d15);
+  border: 1px solid #2a2d3e;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 250px;
+  color: white;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.character-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 0 20px rgba(255, 232, 31, 0.5);
+  border-color: #ffe81f;
+}
+
+/* SPINNER DE CARGA */
+.spinner-border {
+  color: #ffe81f !important;
+}
+
+
+/* BUSCADOR CENTRADO Y ESTILIZADO */
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.input-glow {
+  width: 60%;
+  max-width: 650px;
+  border-radius: 15px;
+  overflow: hidden;
+  background-color: #1a1c29;
+  box-shadow: 0 0 15px rgba(255, 232, 31, 0.3);
+  transition: box-shadow 0.3s ease;
+}
+
+.input-glow:focus-within {
+  box-shadow: 0 0 25px rgba(255, 232, 31, 0.6);
+}
+
+.input-glow .form-control {
+  background-color: #0f111a;
+  color: #fff;
+  border: none;
+}
+
+.input-glow .form-control:focus {
+  background-color: #1a1c29;
+  box-shadow: 0 0 10px #ffe81f;
+  color: #fff;
+}
+
+.input-glow .input-group-text {
+  background-color: #1a1c29;
+  color: #ffe81f;
+  border: none;
+}
+
+
+/* BOTÓN RECARGAR GALÁCTICO */
+.btn-outline-warning {
+  border-color: #ffe81f;
+  color: #ffe81f;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-outline-warning::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 232, 31, 0.4),
+    transparent
+  );
+  transition: all 0.4s ease;
+}
+
+.btn-outline-warning:hover::before {
+  left: 100%;
+}
+
+.btn-outline-warning:hover {
+  background-color: #ffe81f;
+  color: #000;
+  box-shadow: 0 0 20px rgba(255, 232, 31, 0.7);
+  transform: translateY(-2px);
+}
+
+/* EFECTO DE TÍTULO BRILLANTE */ 
+.title-glow {
+  color: #ffe81f !important;
+  text-shadow: 0 0 20px #ffe81f, 0 0 35px #ffcc00;
+  animation: pulse 2s infinite alternate;
+}
+
+@keyframes pulse {
+  from {
+    text-shadow: 0 0 10px #ffe81f;
+  }
+  to {
+    text-shadow: 0 0 25px #ffcc00, 0 0 40px #ffe81f;
+  }
+}
+
+
+/* FILTROS ADICIONALES */
+.filter-select,
+.filter-select:focus,
+input[type="number"] {
+  background-color: #10121a;
+  color: #ffe81f;
+  border: 1px solid #2a2d3e;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(255, 232, 31, 0.2);
+}
+
+.filter-select:hover,
+input[type="number"]:hover {
+  border-color: #ffe81f;
+  box-shadow: 0 0 10px rgba(255, 232, 31, 0.4);
+}
+
+.filter-select option {
+  background-color: #0b0d15;
+  color: #ffe81f;
+}
